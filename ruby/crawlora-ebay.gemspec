@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-ebay"
   spec.version = Crawlora::Ebay::VERSION
   spec.summary = "eBay API client for Crawlora (10 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted eBay API. Covers listing search, item details, seller profiles, feedback and shops, and eBay Live streams across 10 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted eBay API. Access listing search, item details, seller profiles, feedback and shops, and eBay Live streams. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

@@ -1,6 +1,6 @@
 {
   "name": "crawlora/ebay",
-  "description": "Crawlora eBay API client with 10 endpoints for listing search, item details, seller profiles, feedback and shops, and eBay Live streams",
+  "description": "PHP client for Crawlora's hosted eBay API. Access listing search, item details, seller profiles, feedback and shops, and eBay Live streams.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -40,6 +40,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=ebay-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-ebay",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=ebay-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-ebay/blob/main/php/README.md"
   }
 }
